@@ -1,0 +1,19 @@
+const mysql = require("mysql2");
+
+const db = mysql.createConnection({
+  host: process.env.DB_HOST,
+  user: process.env.DB_USER,
+  password: process.env.PASSKEY,
+  database: process.env.DB_DATABASE,
+});
+
+db.connect(err => {
+  if (err) {
+    console.log("DB connection failed:", err);
+    return;
+  }
+  console.log("MySQL Connected");
+});
+
+module.exports = db;
+

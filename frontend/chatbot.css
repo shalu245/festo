@@ -1,0 +1,52 @@
+/* EVA WELCOME CONTAINER */
+#eva-welcome {
+  position: fixed;
+  left: 200px;
+  bottom: 100px;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  z-index: 1000;
+}
+
+/* MESSAGE BUBBLE */
+.eva-message {
+  background: white;
+  padding: 12px 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  font-size: 14px;
+  position: relative;
+  max-width: 230px;
+}
+
+/* Bubble arrow */
+.eva-message::after {
+  content: "";
+  position: absolute;
+  right: -8px;
+  bottom: 20px;
+  width: 0;
+  height: 0;
+  border-left: 8px solid white;
+  border-top: 8px solid transparent;
+  border-bottom: 8px solid transparent;
+}
+
+/* CLOSE BUTTON */
+.close-btn {
+  position: absolute;
+  top: 5px;
+  right: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* AVATAR */
+.eva-avatar img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: 3px solid #4CAF50;
+  left:200px;
+}

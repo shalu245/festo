@@ -1,0 +1,526 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f5;
+      margin: 0;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      position: relative;
+      height: 300px;
+    }
+
+    header img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 30%;
+      left: 10%;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: center;
+      background: #003366;
+      padding: 10px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 20px;
+    }
+
+    h2 {
+      color: #003366;
+    }
+
+    .event-card {
+      background:gray;
+      margin: 25px 0;
+      padding: 25px;
+      border-left: 5px solid #0073e6;
+    }
+
+    .gallery {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .gallery-item {
+      position: relative;
+    }
+
+    .gallery img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      background: rgba(0,0,0,0.5);
+      color: white;
+      padding: 5px;
+      border-radius: 5px;
+      font-size: 0.9em;
+      display: none;
+    }
+
+    .gallery-item:hover .caption {
+      display: block;
+    }
+
+    .form-container, .admin-container {
+      max-width: 400px;
+      margin: 30px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .form-container input,
+    .form-container button {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+    }
+
+    .form-container button:hover {
+      background-color: #0073e6;
+      color: white;
+      cursor: pointer;
+    }
+
+    .admin-container ul {
+      list-style: square;
+      margin: 10px 0;
+      padding-left: 20px;
+    }
+
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .highlight {
+      background-color: #e0f7ff;
+      border-left: 5px solid #0073e6;
+    }
+
+    .user-greeting {
+      text-align: center;
+      font-weight: bold;
+      margin-top: 10px;
+      color: #0066cc;
+    }
+/* EVENT CARDS */
+.event-card {
+  background: white;
+  padding: 15px;
+  margin: 15px 0;
+  border-left: 5px solid #003366;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* REGISTER FORM */
+.form-container {
+  max-width: 200px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+input, button {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  background: #003366;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0055aa;
+}
+
+/* FOOTER */
+footer {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+
+/* Card */
+.container {
+  background: #fff;
+  padding: 25px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+input:focus {
+  border-color: #4facfe;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  background: #4facfe;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #007bff;
+}
+
+/* Message */
+#msg {
+  margin-top: 10px;
+  text-align: center;
+  color: green;
+  font-weight: bold;
+}
+
+/* Admin Dashboard */
+.admin-container {
+  width: 90%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+table {
+  width: 90%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background:green;
+  color: #fff;
+}
+
+tr:nth-child(even) {
+  background: #f2f2f2;
+}
+
+.delete-btn {
+  background: red;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
+.college-section {
+  text-align: center;
+  padding: 30px;
+}
+
+.college-img {
+  width: 70%;
+  max-width: 600px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+.techfest-section {
+  padding: 30px;
+}
+
+.fest-card {
+  background: #f5f5f5;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+.fest-card a {
+  color: blue;
+  font-weight: bold;
+  text-decoration: none;
+}
+/* MODAL BACKGROUND */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* MODAL BOX */
+.modal-content {
+  background: #fff;
+  width: 400px;
+  margin: 10% auto;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  position: relative;
+}
+
+/* CLOSE BUTTON */
+.close {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* INPUTS */
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.modal-content button {
+  width: 100%;
+  padding: 10px;
+  background: #003366;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+input {
+  width: 90%;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+table {
+  margin-top: 20px;
+  border-collapse: collapse;
+  width: 100%;
+  background: white;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background: #007bff;
+  color: white;
+}
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+/* SUCCESS / ERROR MESSAGE */
+#msg {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  display: none;
+  font-weight: bold;
+}
+
+.success {
+  display: block;
+  background-color: #e6ffed;
+  color: #1b7e3c;
+  border-left: 5px solid #1b7e3c;
+}
+
+.error {
+  display: block;
+  background-color: #ffe6e6;
+  color: #b30000;
+  border-left: 5px solid #b30000;
+}
+/* EVENTS SECTION */
+#events {
+  padding: 60px 20px;
+  background: #f4f6f9;
+  text-align: center;
+}
+
+#events h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #003366;
+}
+
+/* Container */
+.events-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Event Card */
+.event-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Text */
+.event-card h3 {
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.event-card p {
+  margin: 8px 0;
+  color: #555;
+  font-size: 15px;
+}
+
+/* Link button */
+.event-card a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 18px;
+  background: #003366;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.event-card a:hover {
+  background: #0055aa;
+}
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background: #fff;
+  width: 350px;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.modal-content input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.modal-content button {
+  padding: 10px 20px;
+  background: #003366;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}

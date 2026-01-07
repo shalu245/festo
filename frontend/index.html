@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Festo | Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+    <img src="https://gitmgurgaon.com/wp/wp-content/uploads/2025/04/b2.jpg" alt="Festoo Banner" width="200" height="100">
+    <div class="overlay">
+      <h1>Welcome to Festoo</h1>
+      <p> GITM College Event Management Platform</p>
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a onclick="scrollToSection('home')">Home</a></li>
+      <li><a onclick="scrollToSection('events')">Events</a></li>
+      <li><a onclick="scrollToSection('gallery')">Gallery</a></li>
+      <li><a onclick="openRegister()">Register</a></li>
+       <li><a onclick="openLogin()">Login</a></li>
+    </ul>
+  </nav>
+   <!-- Home Section -->
+  <section id="home">
+    <h2>Welcome to Festoo</h2>
+    <p> “Festoo is a centralized platform for managing college events, registrations, and event galleries.”</p>
+  </section>
+<!-- Events Section -->
+  <section id="events">
+  <h2>Upcoming Events</h2>
+
+  <div class="events-container">
+
+    <div class="event-card">
+      <h3>Tech Fest 2026</h3>
+      <p><strong>Date:</strong> March 5, 2026</p>
+      <p><strong>Location:</strong> College Auditorium</p>
+      <a href="techfest.html">To know more about Tech Fest</a>
+    </div>
+
+    <div class="event-card">
+      <h3>Cultural Night</h3>
+      <p><strong>Date:</strong> March 20, 2026</p>
+      <p><strong>Location:</strong> Campus Main Ground</p>
+      <a href="cultural.html">Rules & Regulations</a>
+    </div>
+
+    <div class="event-card">
+      <h3>Hackathon</h3>
+      <p><strong>Date:</strong> May 10, 2026</p>
+      <p><strong>Location:</strong> College Auditorium</p>
+      <a href="hackathon.html">Rules & Regulations</a>
+    </div>
+
+    <div class="event-card">
+      <h3>Speech Competition</h3>
+      <p><strong>Date:</strong> Jan 10, 2026</p>
+      <p><strong>Location:</strong> College Auditorium</p>
+      <a href="competetion.html">Know More</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Gallery Section -->
+  <section id="gallery">
+    <h2>Event Photo Gallery</h2>
+    <div class="gallery" id="galleryContainer">
+      <div class="gallery-item">
+        <img src="https://i0.wp.com/currylines.com/wp-content/uploads/2019/10/IMG_20191023_213747.jpg?resize=640%2C414&ssl=1" alt="Event 1">
+        <div class="caption">Tech Fest Highlights</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://gitmgurgaon.com/wp/wp-content/uploads/2025/01/1-1.jpg" alt="Event 2">
+        <div class="caption">Cultural Night Performances</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.shiksha.com/mediadata/images/1686732057phpxuitYi.jpeg" alt="Event 3">
+        <div class="caption">Cultural Night Performances</div>
+    </div>
+   <div class="gallery-item">
+        <img src="https://images.shiksha.com/mediadata/images/1686732057phpxuitYi.jpeg" alt="Event 3">
+        <div class="caption">Cultural Night Performances</div>
+    </div>
+    </div>
+  </section>
+  <div id="registerModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeRegister()">&times;</span>
+
+    <h2>Event Registration</h2>
+
+    <input id="name" placeholder="Student Name">
+    <input id="email" placeholder="Email">
+    <select id="event">
+  <option value="">-- Select Event --</option>
+  <option value="Tech Fest 2025">Tech Fest 2026</option>
+  <option value="Cultural Night">Cultural Night</option>
+  <option value="Hackathon">Hackathon</option>
+  <option value="speech competetion">speech competetion</option>
+  <option value="ALL">ALL</option>
+ <input id="college" placeholder="College Name">
+<button onclick="register()">Register</button>
+    <p id="msg"></p>
+  </div>
+</div>
+<hr>
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeLogin()">&times;</span>
+
+    <h2>Login</h2>
+    <input id="loginEmail" placeholder="Email">
+    <input id="loginPassword" type="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+    <p id="loginMsg"></p>
+  </div>
+</div>
+
+<!-- EVA CHATBOT -->
+     <div id="eva-welcome">
+     <div class="eva-message">
+ Hello, I am <b>Eva</b>, to <br> help you .
+  </div>
+
+  <div class="eva-avatar">
+<img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" alt="Eva" , width="50px",height="50px; ,">
+
+  </div>
+
+  <div id="chatBody"></div>
+
+  <div id="chatFooter">
+    <input type="text" id="chatInput" placeholder="Type your message...">
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+
+<!-- FOOTER -->
+  <footer>
+    © 2025 Festoo | College Event Management System
+  </footer>
+  <script>
+  function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({
+      behavior: "smooth"
+    });
+  }
+  </script>
+
+<script src="script.js"></script>
+</body>
+</html>

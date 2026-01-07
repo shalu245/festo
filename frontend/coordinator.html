@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> cordinator form </title>
+        </head>
+            <body>
+
+<h2>Coordinator Dashboard</h2>
+<h3 id="eventTitle"></h3>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>College</th>
+    </tr>
+  </thead>
+  <tbody id="data"></tbody>
+</table>
+
+<script>
+const eventName = localStorage.getItem("event");
+document.getElementById("eventTitle").innerText =
+  "Event: " + eventName;
+
+fetch("http://localhost:5000/registrations")
+  .then(res => res.json())
+  .then(data => {
+    let rows = "";
+    data
+      .filter(r => r.event === eventName)
+      .forEach(r => {
+        rows += `<tr>
+          <td>${r.name}</td>
+          <td>${r.email}</td>
+          <td>${r.college}</td>
+        </tr>`;
+      });
+    document.getElementById("data").innerHTML = rows;
+  });
+</script>
+</body>
+</html>
